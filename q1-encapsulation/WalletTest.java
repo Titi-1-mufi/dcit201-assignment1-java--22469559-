@@ -1,4 +1,7 @@
-import javax.swing.plaf.synth.SynthOptionPaneUI;
+
+//Nantogmah Mufida Maltit
+//22469559
+//question 2
 
 public class WalletTest {
     public static void main(String[] args) {
