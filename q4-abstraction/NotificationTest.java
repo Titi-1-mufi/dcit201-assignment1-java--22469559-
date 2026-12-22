@@ -52,5 +52,6 @@ public class NotificationTest {
                 + String.format("%.2f", totalCost));
 
         service.scheduleAll("2026-12-23 09:00");
+
     }
 }
